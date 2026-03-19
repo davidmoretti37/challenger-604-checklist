@@ -419,13 +419,13 @@ export default function App() {
             fontWeight: 600, letterSpacing: "0.05em", cursor: "pointer",
             padding: "0 0 10px", display: "flex", alignItems: "center", gap: 6
           }}>
-            \u2190 ALL PHASES
+            ← ALL PHASES
           </button>
         )}
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start" }}>
           <div>
             <div style={{ fontSize: 11, letterSpacing: "0.12em", color: "#6eb88a", fontWeight: 700, textTransform: "uppercase", marginBottom: 4 }}>
-              \u2708 Challenger 604 \u00b7 S/N 5394
+              ✈ Challenger 604 · S/N 5394
             </div>
             <div style={{ fontSize: phase ? 17 : 20, fontWeight: 700, lineHeight: 1.2, color: "#f0ebe0" }}>
               {phase ? phase.title : "Acquisition Checklist"}
@@ -441,7 +441,7 @@ export default function App() {
               fontSize: 10, fontWeight: 700, letterSpacing: "0.06em", marginTop: 4,
               color: saveFlash ? "#6eb88a" : "transparent",
               transition: "color 0.3s"
-            }}>\u2713 SAVED</div>
+            }}>✓ SAVED</div>
           </div>
         </div>
         <div style={{ marginTop: 14, height: 4, background: "#1a2520", borderRadius: 2, overflow: "hidden" }}>
@@ -487,7 +487,7 @@ export default function App() {
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
                   <div>
                     <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.1em", color: allDone ? "#6eb88a" : "#7a9a88", textTransform: "uppercase" }}>
-                      {p.label} \u00b7 {p.timeline}
+                      {p.label} · {p.timeline}
                     </div>
                     <div style={{ fontSize: 15, fontWeight: 600, color: "#e8e4dc", marginTop: 3, lineHeight: 1.3 }}>
                       {p.title}
@@ -498,7 +498,7 @@ export default function App() {
                       <div style={{ fontSize: 17, fontWeight: 700, color: allDone ? "#6eb88a" : "#c0bfba" }}>{pct}%</div>
                       <div style={{ fontSize: 10, color: "#7a8f85" }}>{done}/{total}</div>
                     </div>
-                    <div style={{ color: "#4a6a5a", fontSize: 16 }}>\u203a</div>
+                    <div style={{ color: "#4a6a5a", fontSize: 16 }}>›</div>
                   </div>
                 </div>
                 <div style={{ marginTop: 10, height: 3, background: "#1a2520", borderRadius: 2, overflow: "hidden" }}>
@@ -517,12 +517,12 @@ export default function App() {
             borderRadius: 14, padding: "16px"
           }}>
             <div style={{ fontSize: 11, letterSpacing: "0.1em", color: "#6eb88a", fontWeight: 700, marginBottom: 12, textTransform: "uppercase" }}>
-              \ud83d\udccb Aircraft Quick Reference
+              📋 Aircraft Quick Reference
             </div>
             {[
               ["Type", "Bombardier Challenger 604 (CL-600-2B16)"],
-              ["S/N", "5394 \u00b7 MFR 1998"],
-              ["Engines", "2\u00d7 GE CF34-3B turbofan"],
+              ["S/N", "5394 · MFR 1998"],
+              ["Engines", "2× GE CF34-3B turbofan"],
               ["APU", "Allied Signal RE100 / APS 1000"],
               ["MTOW", "47,600 lbs"],
               ["Range", "~4,000 nm (NBAA IFR)"],
@@ -576,7 +576,7 @@ export default function App() {
                     }}>
                       {sectionDone}/{sectionTotal}
                     </span>
-                    <span style={{ color: "#4a6a5a", fontSize: 16, transform: isOpen ? "rotate(90deg)" : "none", transition: "transform 0.2s", display: "inline-block" }}>\u203a</span>
+                    <span style={{ color: "#4a6a5a", fontSize: 16, transform: isOpen ? "rotate(90deg)" : "none", transition: "transform 0.2s", display: "inline-block" }}>›</span>
                   </div>
                 </button>
 
@@ -603,7 +603,7 @@ export default function App() {
                               cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center",
                               transition: "all 0.2s", marginTop: 1
                             }}>
-                              {isChecked && <span style={{ color: "white", fontSize: 13, fontWeight: 700 }}>\u2713</span>}
+                              {isChecked && <span style={{ color: "white", fontSize: 13, fontWeight: 700 }}>✓</span>}
                             </button>
 
                             <div style={{ flex: 1, minWidth: 0 }}>
@@ -624,7 +624,7 @@ export default function App() {
                                   padding: "5px 0 0", textTransform: "uppercase",
                                   display: "flex", alignItems: "center", gap: 4
                                 }}>
-                                  <span style={{ transform: subOpen ? "rotate(90deg)" : "none", display: "inline-block", transition: "transform 0.2s" }}>\u203a</span>
+                                  <span style={{ transform: subOpen ? "rotate(90deg)" : "none", display: "inline-block", transition: "transform 0.2s" }}>›</span>
                                   {subOpen ? "Hide" : `${item.sub.length} details`}
                                 </button>
                               )}
@@ -637,7 +637,7 @@ export default function App() {
                                       padding: "3px 0",
                                       borderBottom: si < item.sub.length - 1 ? "1px solid #141e18" : "none"
                                     }}>
-                                      \u25e6 {s}
+                                      ◦ {s}
                                     </div>
                                   ))}
                                 </div>
